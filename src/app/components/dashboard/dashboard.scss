@@ -1,0 +1,16 @@
+
+.dashboard-content {
+    min-height: 100vh;
+}
+
+.dashboard-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+
+.chart-placeholder {
+    height: 280px;
+    background: #f8f9fa;
+}

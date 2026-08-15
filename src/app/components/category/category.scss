@@ -1,0 +1,29 @@
+.category-page {
+    min-height: 100%;
+}
+
+.category-page .card {
+    border-radius: 1rem;
+}
+
+.category-page .card-body h2 {
+    font-weight: 600;
+}
+
+.category-page .form-control {
+    border-radius: 0.75rem;
+}
+
+.category-page .table th {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+}
+
+.category-page .table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.06);
+}
+
+.category-page .badge.bg-info {
+    font-size: 0.85rem;
+    padding: 0.65rem 0.9rem;
+}

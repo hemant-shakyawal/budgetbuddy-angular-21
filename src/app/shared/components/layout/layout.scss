@@ -1,0 +1,22 @@
+.container-wrapper {
+    height: 100vh;
+    display: flex;
+    align-items: stretch;
+}
+
+.dashboard-content {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-content>app-header {
+    flex: 0 0 auto;
+}
+
+.dashboard-content .content-scroll {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 1.5rem;
+}

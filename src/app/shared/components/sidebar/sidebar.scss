@@ -1,0 +1,25 @@
+.dashboard-sidebar {
+    width: 260px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand {
+    background: #f8f9fa;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+}
+
+.nav-link {
+    color: #495057;
+    padding: 0.95rem 1rem;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    background: #e9f0ff;
+    color: #0d6efd;
+}
